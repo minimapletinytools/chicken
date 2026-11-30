@@ -1298,9 +1298,21 @@
       "currency": "USD",
       "timestamp": "2026-11-29T15:32:18.637315+00:00",
       "total_count": 2
+    },
+    {
+      "auction_count": 1,
+      "auction_min": 366.0,
+      "bin_count": 1,
+      "bin_max": 659.99,
+      "bin_median": 659.99,
+      "bin_min": 659.99,
+      "bin_min_url": "https://www.ebay.com/itm/267854844525?_skw=Spyderco+Kris&hash=item3e5d64926d:g:D4oAAeSwgfZrB5vl",
+      "currency": "USD",
+      "timestamp": "2026-11-30T19:10:39.792772+00:00",
+      "total_count": 2
     }
   ],
-  "last_checked": "2026-11-29T15:32:18.637315+00:00",
+  "last_checked": "2026-11-30T19:10:39.792772+00:00",
   "search_id": "spyderco-kris",
   "search_type": "specific",
   "seen_auction_ids": [
