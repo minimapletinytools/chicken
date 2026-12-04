@@ -1282,9 +1282,21 @@
       "currency": "USD",
       "timestamp": "2026-12-03T07:17:23.317160+00:00",
       "total_count": 8
+    },
+    {
+      "auction_count": 0,
+      "auction_min": null,
+      "bin_count": 8,
+      "bin_max": 30.0,
+      "bin_median": 11.42,
+      "bin_min": 5.99,
+      "bin_min_url": "https://www.ebay.com/itm/377478636618?_skw=Byrd+Finch&hash=item57e37ae44a:g:vxsAAeSwNRJqnpmS",
+      "currency": "USD",
+      "timestamp": "2026-12-04T14:50:05.546267+00:00",
+      "total_count": 8
     }
   ],
-  "last_checked": "2026-12-03T07:17:23.317160+00:00",
+  "last_checked": "2026-12-04T14:50:05.546267+00:00",
   "search_id": "byrd-finch",
   "search_type": "specific",
   "seen_auction_ids": [
