@@ -1346,9 +1346,21 @@
       "currency": "USD",
       "timestamp": "2026-12-04T14:49:56.873830+00:00",
       "total_count": 16
+    },
+    {
+      "auction_count": 0,
+      "auction_min": null,
+      "bin_count": 16,
+      "bin_max": 96.99,
+      "bin_median": 60.0,
+      "bin_min": 54.0,
+      "bin_min_url": "https://www.ebay.com/itm/257742720552?_skw=Spyderco+Gooney&hash=item3c02a9ce28:g:-IsAAeSw5UJqflxL",
+      "currency": "USD",
+      "timestamp": "2026-12-05T15:36:56.725752+00:00",
+      "total_count": 16
     }
   ],
-  "last_checked": "2026-12-04T14:49:56.873830+00:00",
+  "last_checked": "2026-12-05T15:36:56.725752+00:00",
   "search_id": "spyderco-gooney",
   "search_type": "specific",
   "seen_auction_ids": [
