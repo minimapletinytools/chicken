@@ -676,9 +676,21 @@
       "currency": "USD",
       "timestamp": "2026-12-05T15:37:18.159173+00:00",
       "total_count": 15
+    },
+    {
+      "auction_count": 1,
+      "auction_min": 249.0,
+      "bin_count": 13,
+      "bin_max": 1500.0,
+      "bin_median": 274.03,
+      "bin_min": 180.0,
+      "bin_min_url": "https://www.ebay.com/itm/128216593299?_skw=Jellycat+Gus+Gryphon&hash=item1dda4df393:g:~64AAeSwxptrByGf",
+      "currency": "USD",
+      "timestamp": "2026-12-06T15:39:08.221339+00:00",
+      "total_count": 14
     }
   ],
-  "last_checked": "2026-12-05T15:37:18.159173+00:00",
+  "last_checked": "2026-12-06T15:39:08.221339+00:00",
   "search_id": "jellycat-gus-gryphon",
   "search_type": "specific",
   "seen_auction_ids": [

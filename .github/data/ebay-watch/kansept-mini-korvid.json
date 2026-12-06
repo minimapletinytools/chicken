@@ -1306,9 +1306,21 @@
       "currency": "USD",
       "timestamp": "2026-12-05T15:37:03.515752+00:00",
       "total_count": 52
+    },
+    {
+      "auction_count": 2,
+      "auction_min": 20.5,
+      "bin_count": 50,
+      "bin_max": 109.89,
+      "bin_median": 69.0,
+      "bin_min": 49.99,
+      "bin_min_url": "https://www.ebay.com/itm/206570763259?_skw=Kansept+Mini+Korvid&hash=item301893b3fb:g:n8sAAeSwMyBqsHy7",
+      "currency": "USD",
+      "timestamp": "2026-12-06T15:38:54.739229+00:00",
+      "total_count": 52
     }
   ],
-  "last_checked": "2026-12-05T15:37:03.515752+00:00",
+  "last_checked": "2026-12-06T15:38:54.739229+00:00",
   "search_id": "kansept-mini-korvid",
   "search_type": "specific",
   "seen_auction_ids": [
@@ -1321,7 +1333,8 @@
     "v1|920055376368|0",
     "v1|840153482873|0",
     "v1|840174442212|0",
-    "v1|267859365977|0"
+    "v1|267859365977|0",
+    "v1|840195763981|0"
   ],
   "source": "ebay"
 }
