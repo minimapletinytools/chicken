@@ -1075,9 +1075,21 @@
       "currency": "USD",
       "timestamp": "2026-12-06T15:39:05.658779+00:00",
       "total_count": 5
+    },
+    {
+      "auction_count": 1,
+      "auction_min": 225.0,
+      "bin_count": 4,
+      "bin_max": 629.99,
+      "bin_median": 374.5,
+      "bin_min": 350.89,
+      "bin_min_url": "https://www.ebay.com/itm/801007368653?_skw=Spyderco+Shabaria&hash=itemba7fc279cd:g:384AAeSwE6drFFv4",
+      "currency": "USD",
+      "timestamp": "2026-12-08T18:24:10.206683+00:00",
+      "total_count": 5
     }
   ],
-  "last_checked": "2026-12-06T15:39:05.658779+00:00",
+  "last_checked": "2026-12-08T18:24:10.206683+00:00",
   "search_id": "spyderco-shabaria",
   "search_type": "specific",
   "seen_auction_ids": [
@@ -1085,7 +1097,8 @@
     "v1|377651791563|0",
     "v1|377671251316|0",
     "v1|366837969417|0",
-    "v1|377690561864|0"
+    "v1|377690561864|0",
+    "v1|377713150506|0"
   ],
   "source": "ebay"
 }

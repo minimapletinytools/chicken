@@ -1111,9 +1111,21 @@
       "currency": "USD",
       "timestamp": "2026-12-06T15:39:04.355215+00:00",
       "total_count": 6
+    },
+    {
+      "auction_count": 0,
+      "auction_min": null,
+      "bin_count": 7,
+      "bin_max": 425.0,
+      "bin_median": 295.0,
+      "bin_min": 199.99,
+      "bin_min_url": "https://www.ebay.com/itm/377710049318?_skw=Jellycat+Yani+Yeti&hash=item57f145f826:g:UcIAAeSwwONrFcQU",
+      "currency": "USD",
+      "timestamp": "2026-12-08T18:24:09.239395+00:00",
+      "total_count": 7
     }
   ],
-  "last_checked": "2026-12-06T15:39:04.355215+00:00",
+  "last_checked": "2026-12-08T18:24:09.239395+00:00",
   "search_id": "jellycat-yani-yeti",
   "search_type": "specific",
   "seen_auction_ids": [

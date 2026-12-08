@@ -1370,9 +1370,21 @@
       "currency": "USD",
       "timestamp": "2026-12-06T15:38:50.593880+00:00",
       "total_count": 32
+    },
+    {
+      "auction_count": 1,
+      "auction_min": 55.0,
+      "bin_count": 32,
+      "bin_max": 219.98,
+      "bin_median": 81.0,
+      "bin_min": 11.95,
+      "bin_min_url": "https://www.ebay.com/itm/407085119191?_skw=Spyderco+Cat&hash=item5ec829f6d7:g:264AAOSwkN1oW5k~",
+      "currency": "USD",
+      "timestamp": "2026-12-08T18:23:46.449954+00:00",
+      "total_count": 33
     }
   ],
-  "last_checked": "2026-12-06T15:38:50.593880+00:00",
+  "last_checked": "2026-12-08T18:23:46.449954+00:00",
   "search_id": "spyderco-cat",
   "search_type": "specific",
   "seen_auction_ids": [
@@ -1394,7 +1406,8 @@
     "v1|840028770185|0",
     "v1|840053196179|0",
     "v1|840121668151|0",
-    "v1|820373778246|0"
+    "v1|820373778246|0",
+    "v1|840202357031|0"
   ],
   "source": "ebay"
 }

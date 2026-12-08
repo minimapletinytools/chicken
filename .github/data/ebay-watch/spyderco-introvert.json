@@ -1370,9 +1370,21 @@
       "currency": "USD",
       "timestamp": "2026-12-06T15:38:42.181307+00:00",
       "total_count": 0
+    },
+    {
+      "auction_count": 0,
+      "auction_min": null,
+      "bin_count": 0,
+      "bin_max": null,
+      "bin_median": null,
+      "bin_min": null,
+      "bin_min_url": null,
+      "currency": "USD",
+      "timestamp": "2026-12-08T18:23:32.145283+00:00",
+      "total_count": 0
     }
   ],
-  "last_checked": "2026-12-06T15:38:42.181307+00:00",
+  "last_checked": "2026-12-08T18:23:32.145283+00:00",
   "search_id": "spyderco-introvert",
   "search_type": "specific",
   "seen_auction_ids": [

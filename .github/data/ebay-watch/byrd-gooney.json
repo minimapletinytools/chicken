@@ -1318,9 +1318,21 @@
       "currency": "USD",
       "timestamp": "2026-12-06T15:38:56.691500+00:00",
       "total_count": 20
+    },
+    {
+      "auction_count": 0,
+      "auction_min": null,
+      "bin_count": 19,
+      "bin_max": 62.84,
+      "bin_median": 60.0,
+      "bin_min": 54.0,
+      "bin_min_url": "https://www.ebay.com/itm/257742720552?_skw=Byrd+Gooney&hash=item3c02a9ce28:g:-IsAAeSw5UJqflxL",
+      "currency": "USD",
+      "timestamp": "2026-12-08T18:23:56.778871+00:00",
+      "total_count": 19
     }
   ],
-  "last_checked": "2026-12-06T15:38:56.691500+00:00",
+  "last_checked": "2026-12-08T18:23:56.778871+00:00",
   "search_id": "byrd-gooney",
   "search_type": "specific",
   "seen_auction_ids": [
