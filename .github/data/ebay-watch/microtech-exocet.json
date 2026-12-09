@@ -1,6 +1,11 @@
 {
-  "all_time_min_bin_item": null,
-  "all_time_min_bin_price": null,
+  "all_time_min_bin_item": {
+    "id": "v1|820457161502|0",
+    "seen_at": "2026-12-09T20:56:41.717347+00:00",
+    "title": "Microtech M-Stitch Green Aluminum",
+    "url": "https://www.ebay.com/itm/820457161502?_skw=Microtech+Exocet&hash=itembf070ec31e:g:2sYAAeSw8JlrGTJc"
+  },
+  "all_time_min_bin_price": 225.0,
   "currency": "USD",
   "history": [
     {
@@ -1325,9 +1330,21 @@
       "currency": "USD",
       "timestamp": "2026-12-08T18:24:04.364508+00:00",
       "total_count": 0
+    },
+    {
+      "auction_count": 0,
+      "auction_min": null,
+      "bin_count": 1,
+      "bin_max": 225.0,
+      "bin_median": 225.0,
+      "bin_min": 225.0,
+      "bin_min_url": "https://www.ebay.com/itm/820457161502?_skw=Microtech+Exocet&hash=itembf070ec31e:g:2sYAAeSw8JlrGTJc",
+      "currency": "USD",
+      "timestamp": "2026-12-09T20:56:41.717347+00:00",
+      "total_count": 1
     }
   ],
-  "last_checked": "2026-12-08T18:24:04.364508+00:00",
+  "last_checked": "2026-12-09T20:56:41.717347+00:00",
   "search_id": "microtech-exocet",
   "search_type": "specific",
   "seen_auction_ids": [],
