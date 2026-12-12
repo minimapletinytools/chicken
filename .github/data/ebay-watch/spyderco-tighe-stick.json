@@ -1418,9 +1418,21 @@
       "currency": "USD",
       "timestamp": "2026-12-11T23:28:25.261960+00:00",
       "total_count": 0
+    },
+    {
+      "auction_count": 0,
+      "auction_min": null,
+      "bin_count": 0,
+      "bin_max": null,
+      "bin_median": null,
+      "bin_min": null,
+      "bin_min_url": null,
+      "currency": "USD",
+      "timestamp": "2026-12-12T22:08:59.368675+00:00",
+      "total_count": 0
     }
   ],
-  "last_checked": "2026-12-11T23:28:25.261960+00:00",
+  "last_checked": "2026-12-12T22:08:59.368675+00:00",
   "search_id": "spyderco-tighe-stick",
   "search_type": "specific",
   "seen_auction_ids": [
