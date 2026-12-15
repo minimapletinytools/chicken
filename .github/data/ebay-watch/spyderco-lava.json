@@ -1442,9 +1442,21 @@
       "currency": "USD",
       "timestamp": "2026-12-13T21:33:26.461627+00:00",
       "total_count": 8
+    },
+    {
+      "auction_count": 1,
+      "auction_min": 128.05,
+      "bin_count": 7,
+      "bin_max": 415.0,
+      "bin_median": 180.0,
+      "bin_min": 129.95,
+      "bin_min_url": "https://www.ebay.com/itm/147727756762?_skw=Spyderco+Lava&hash=item226542adda:g:VhMAAeSw44ZrHsM0",
+      "currency": "USD",
+      "timestamp": "2026-12-15T01:40:26.533196+00:00",
+      "total_count": 8
     }
   ],
-  "last_checked": "2026-12-13T21:33:26.461627+00:00",
+  "last_checked": "2026-12-15T01:40:26.533196+00:00",
   "search_id": "spyderco-lava",
   "search_type": "specific",
   "seen_auction_ids": [
