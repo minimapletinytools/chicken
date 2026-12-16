@@ -1466,9 +1466,21 @@
       "currency": "USD",
       "timestamp": "2026-12-16T02:19:17.063474+00:00",
       "total_count": 1
+    },
+    {
+      "auction_count": 0,
+      "auction_min": null,
+      "bin_count": 1,
+      "bin_max": 319.0,
+      "bin_median": 319.0,
+      "bin_min": 319.0,
+      "bin_min_url": "https://www.ebay.com/itm/198763751732?_skw=Spyderco+Poliwog&hash=item2e473e2934:g:s-wAAeSwQ9tq590a",
+      "currency": "USD",
+      "timestamp": "2026-12-16T17:13:30.108272+00:00",
+      "total_count": 1
     }
   ],
-  "last_checked": "2026-12-16T02:19:17.063474+00:00",
+  "last_checked": "2026-12-16T17:13:30.108272+00:00",
   "search_id": "spyderco-poliwog",
   "search_type": "specific",
   "seen_auction_ids": [],
