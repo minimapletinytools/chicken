@@ -1454,9 +1454,21 @@
       "currency": "USD",
       "timestamp": "2026-12-15T01:40:30.126378+00:00",
       "total_count": 30
+    },
+    {
+      "auction_count": 1,
+      "auction_min": 149.0,
+      "bin_count": 29,
+      "bin_max": 736.49,
+      "bin_median": 291.75,
+      "bin_min": 200.0,
+      "bin_min_url": "https://www.ebay.com/itm/940150864345?_skw=Spyderco+P%27Kal&hash=itemdae55bb9d9:g:NHgAAeSwVmJrFk0m",
+      "currency": "USD",
+      "timestamp": "2026-12-16T02:19:16.150710+00:00",
+      "total_count": 30
     }
   ],
-  "last_checked": "2026-12-15T01:40:30.126378+00:00",
+  "last_checked": "2026-12-16T02:19:16.150710+00:00",
   "search_id": "spyderco-pkal",
   "search_type": "specific",
   "seen_auction_ids": [
@@ -1473,7 +1485,8 @@
     "v1|920168764108|0",
     "v1|336911565271|0",
     "v1|407396472977|0",
-    "v1|407409453352|0"
+    "v1|407409453352|0",
+    "v1|407435800651|0"
   ],
   "source": "ebay"
 }

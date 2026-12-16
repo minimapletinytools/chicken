@@ -1402,9 +1402,21 @@
       "currency": "USD",
       "timestamp": "2026-12-15T01:40:38.585052+00:00",
       "total_count": 51
+    },
+    {
+      "auction_count": 3,
+      "auction_min": 11.5,
+      "bin_count": 50,
+      "bin_max": 81.19,
+      "bin_median": 63.97,
+      "bin_min": 24.99,
+      "bin_min_url": "https://www.ebay.com/itm/820075824445?_skw=Kizer+Microbe&hash=itembef054053d:g:Ra0AAeSwvEZql21T",
+      "currency": "USD",
+      "timestamp": "2026-12-16T02:19:26.714788+00:00",
+      "total_count": 53
     }
   ],
-  "last_checked": "2026-12-15T01:40:38.585052+00:00",
+  "last_checked": "2026-12-16T02:19:26.714788+00:00",
   "search_id": "kizer-microbe",
   "search_type": "specific",
   "seen_auction_ids": [
@@ -1430,7 +1442,9 @@
     "v1|227612981168|0",
     "v1|287732873894|0",
     "v1|227644467022|0",
-    "v1|198857758787|0"
+    "v1|198857758787|0",
+    "v1|138008840300|0",
+    "v1|138006927146|0"
   ],
   "source": "ebay"
 }
