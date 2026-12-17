@@ -1466,9 +1466,21 @@
       "currency": "USD",
       "timestamp": "2026-12-16T17:13:36.935323+00:00",
       "total_count": 12
+    },
+    {
+      "auction_count": 0,
+      "auction_min": null,
+      "bin_count": 12,
+      "bin_max": 725.29,
+      "bin_median": 617.5,
+      "bin_min": 475.0,
+      "bin_min_url": "https://www.ebay.com/itm/147605814376?_skw=Spyderco+SpydeRench&hash=item225dfdfc68:g:2BEAAeSwU6Jqur2L",
+      "currency": "USD",
+      "timestamp": "2026-12-17T13:01:33.262552+00:00",
+      "total_count": 12
     }
   ],
-  "last_checked": "2026-12-16T17:13:36.935323+00:00",
+  "last_checked": "2026-12-17T13:01:33.262552+00:00",
   "search_id": "spyderco-spyderench",
   "search_type": "specific",
   "seen_auction_ids": [

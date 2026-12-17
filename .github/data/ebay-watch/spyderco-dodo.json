@@ -1478,9 +1478,21 @@
       "currency": "USD",
       "timestamp": "2026-12-16T17:13:27.518816+00:00",
       "total_count": 22
+    },
+    {
+      "auction_count": 3,
+      "auction_min": 189.0,
+      "bin_count": 20,
+      "bin_max": 423.0,
+      "bin_median": 349.49,
+      "bin_min": 249.99,
+      "bin_min_url": "https://www.ebay.com/itm/336945409022?_skw=Spyderco+Dodo&hash=item4e7382ebfe:g:uecAAeSwiBFrBfua",
+      "currency": "USD",
+      "timestamp": "2026-12-17T13:01:25.276925+00:00",
+      "total_count": 23
     }
   ],
-  "last_checked": "2026-12-16T17:13:27.518816+00:00",
+  "last_checked": "2026-12-17T13:01:25.276925+00:00",
   "search_id": "spyderco-dodo",
   "search_type": "specific",
   "seen_auction_ids": [
