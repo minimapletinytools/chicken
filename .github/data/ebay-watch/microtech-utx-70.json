@@ -1438,9 +1438,21 @@
       "currency": "USD",
       "timestamp": "2026-12-17T13:01:43.708375+00:00",
       "total_count": 34
+    },
+    {
+      "auction_count": 0,
+      "auction_min": null,
+      "bin_count": 33,
+      "bin_max": 27.24,
+      "bin_median": 12.76,
+      "bin_min": 7.21,
+      "bin_min_url": "https://www.ebay.com/itm/920026019772?_skw=Microtech+UTX-70&hash=itemd635d2f7bc:g:8hEAAeSwumFpEolK",
+      "currency": "USD",
+      "timestamp": "2026-12-18T12:44:15.077193+00:00",
+      "total_count": 33
     }
   ],
-  "last_checked": "2026-12-17T13:01:43.708375+00:00",
+  "last_checked": "2026-12-18T12:44:15.077193+00:00",
   "search_id": "microtech-utx-70",
   "search_type": "specific",
   "seen_auction_ids": [],

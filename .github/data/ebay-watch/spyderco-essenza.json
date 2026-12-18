@@ -1490,9 +1490,21 @@
       "currency": "USD",
       "timestamp": "2026-12-17T13:01:28.488920+00:00",
       "total_count": 27
+    },
+    {
+      "auction_count": 0,
+      "auction_min": null,
+      "bin_count": 27,
+      "bin_max": 283.66,
+      "bin_median": 176.25,
+      "bin_min": 124.95,
+      "bin_min_url": "https://www.ebay.com/itm/880178459690?_skw=Spyderco+Essenza&hash=itemcceeb9742a:g:8hYAAeSwauVrEwg5",
+      "currency": "USD",
+      "timestamp": "2026-12-18T12:44:02.788572+00:00",
+      "total_count": 27
     }
   ],
-  "last_checked": "2026-12-17T13:01:28.488920+00:00",
+  "last_checked": "2026-12-18T12:44:02.788572+00:00",
   "search_id": "spyderco-essenza",
   "search_type": "specific",
   "seen_auction_ids": [

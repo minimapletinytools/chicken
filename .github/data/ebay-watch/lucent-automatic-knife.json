@@ -1343,9 +1343,21 @@
       "currency": "USD",
       "timestamp": "2026-12-17T13:01:45.258398+00:00",
       "total_count": 0
+    },
+    {
+      "auction_count": 0,
+      "auction_min": null,
+      "bin_count": 0,
+      "bin_max": null,
+      "bin_median": null,
+      "bin_min": null,
+      "bin_min_url": null,
+      "currency": "USD",
+      "timestamp": "2026-12-18T12:44:16.310710+00:00",
+      "total_count": 0
     }
   ],
-  "last_checked": "2026-12-17T13:01:45.258398+00:00",
+  "last_checked": "2026-12-18T12:44:16.310710+00:00",
   "search_id": "lucent-automatic-knife",
   "search_type": "specific",
   "seen_auction_ids": [],
