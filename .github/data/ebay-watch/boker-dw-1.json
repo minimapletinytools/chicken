@@ -1,11 +1,11 @@
 {
   "all_time_min_bin_item": {
     "id": "v1|820347079120|0",
-    "seen_at": "2026-12-08T18:23:50.728195+00:00",
+    "seen_at": "2026-12-23T13:47:13.521435+00:00",
     "title": "Pocket Knife Lot: Flash2 SOG, Micro Recon1 Cold Steel, DW1 Boker, Shuffle Kersha",
     "url": "https://www.ebay.com/itm/820347079120?_skw=Boker+%22DW-1%22&hash=itembf007f09d0:g:UHMAAeSwvd9q9dSJ"
   },
-  "all_time_min_bin_price": 55.0,
+  "all_time_min_bin_price": 49.0,
   "currency": "USD",
   "history": [
     {
@@ -1507,9 +1507,21 @@
       "currency": "USD",
       "timestamp": "2026-12-22T13:59:17.747375+00:00",
       "total_count": 1
+    },
+    {
+      "auction_count": 0,
+      "auction_min": null,
+      "bin_count": 1,
+      "bin_max": 49.0,
+      "bin_median": 49.0,
+      "bin_min": 49.0,
+      "bin_min_url": "https://www.ebay.com/itm/820347079120?_skw=Boker+%22DW-1%22&hash=itembf007f09d0:g:UHMAAeSwvd9q9dSJ",
+      "currency": "USD",
+      "timestamp": "2026-12-23T13:47:13.521435+00:00",
+      "total_count": 1
     }
   ],
-  "last_checked": "2026-12-22T13:59:17.747375+00:00",
+  "last_checked": "2026-12-23T13:47:13.521435+00:00",
   "search_id": "boker-dw-1",
   "search_type": "specific",
   "seen_auction_ids": [
