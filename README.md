@@ -10,3 +10,17 @@ live under `.github/workflows/` per GitHub's requirements.
 - [ebay-watch](ebay-watch/) — watches specific eBay or Yahoo Auctions Japan items
   for price drops and new auctions, and collects broad searches into a daily
   listing digest. See [ebay-watch/README.md](ebay-watch/README.md).
+
+## Skills
+
+Personal Claude Code skills for use in any project live in [skills/](skills/).
+To make one available everywhere, symlink its folder into `~/.claude/skills/`:
+
+```
+ln -s "$PWD/skills/comment-style" ~/.claude/skills/comment-style
+```
+
+- [comment-style](skills/comment-style/SKILL.md) — style rules for code
+  comments and documentation.
+
+Skills that only apply to this repo live in `.agents/skills/` instead.
