@@ -1586,9 +1586,21 @@
       "currency": "USD",
       "timestamp": "2026-12-24T13:51:31.349915+00:00",
       "total_count": 8
+    },
+    {
+      "auction_count": 0,
+      "auction_min": null,
+      "bin_count": 8,
+      "bin_max": 795.0,
+      "bin_median": 479.0,
+      "bin_min": 319.95,
+      "bin_min_url": "https://www.ebay.com/itm/377738763239?_skw=Spyderco+Gunting&hash=item57f2fc1be7:g:XTUAAeSwZBRqsb2I",
+      "currency": "USD",
+      "timestamp": "2026-12-25T13:44:48.575476+00:00",
+      "total_count": 8
     }
   ],
-  "last_checked": "2026-12-24T13:51:31.349915+00:00",
+  "last_checked": "2026-12-25T13:44:48.575476+00:00",
   "search_id": "spyderco-gunting",
   "search_type": "specific",
   "seen_auction_ids": [
