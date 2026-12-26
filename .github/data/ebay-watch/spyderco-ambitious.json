@@ -1456,9 +1456,21 @@
       "currency": "USD",
       "timestamp": "2026-12-25T13:45:07.750887+00:00",
       "total_count": 50
+    },
+    {
+      "auction_count": 0,
+      "auction_min": null,
+      "bin_count": 50,
+      "bin_max": 39.98,
+      "bin_median": 18.24,
+      "bin_min": 8.09,
+      "bin_min_url": "https://www.ebay.com/itm/255155410487?_skw=Spyderco+Ambitious&hash=item3b68729637:g:go0AAOSwZaJhU9aJ",
+      "currency": "USD",
+      "timestamp": "2026-12-26T13:00:35.826638+00:00",
+      "total_count": 50
     }
   ],
-  "last_checked": "2026-12-25T13:45:07.750887+00:00",
+  "last_checked": "2026-12-26T13:00:35.826638+00:00",
   "search_id": "spyderco-ambitious",
   "search_type": "specific",
   "seen_auction_ids": [
