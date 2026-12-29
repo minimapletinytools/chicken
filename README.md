@@ -22,5 +22,8 @@ ln -s "$PWD/skills/comment-style" ~/.claude/skills/comment-style
 
 - [comment-style](skills/comment-style/SKILL.md) — style rules for code
   comments and documentation.
+- [photoorganizer](skills/photoorganizer/SKILL.md) — sorts folders of phone photos,
+  picks the best of similar shots, names them, and copies them to keep and
+  archive folders by category.
 
 Skills that only apply to this repo live in `.agents/skills/` instead.
