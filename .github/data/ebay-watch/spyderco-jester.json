@@ -1646,9 +1646,21 @@
       "currency": "USD",
       "timestamp": "2026-12-29T14:59:32.864319+00:00",
       "total_count": 4
+    },
+    {
+      "auction_count": 0,
+      "auction_min": null,
+      "bin_count": 4,
+      "bin_max": 499.0,
+      "bin_median": 257.49,
+      "bin_min": 159.0,
+      "bin_min_url": "https://www.ebay.com/itm/377700443624?_skw=Spyderco+Jester&hash=item57f0b365e8:g:D1kAAeSwTl5rEZjL",
+      "currency": "USD",
+      "timestamp": "2026-12-30T00:39:25.709832+00:00",
+      "total_count": 4
     }
   ],
-  "last_checked": "2026-12-29T14:59:32.864319+00:00",
+  "last_checked": "2026-12-30T00:39:25.709832+00:00",
   "search_id": "spyderco-jester",
   "search_type": "specific",
   "seen_auction_ids": [

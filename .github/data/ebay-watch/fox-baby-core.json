@@ -1594,9 +1594,21 @@
       "currency": "USD",
       "timestamp": "2026-12-29T14:59:43.498791+00:00",
       "total_count": 31
+    },
+    {
+      "auction_count": 0,
+      "auction_min": null,
+      "bin_count": 31,
+      "bin_max": 238.45,
+      "bin_median": 121.84,
+      "bin_min": 74.86,
+      "bin_min_url": "https://www.ebay.com/itm/336754603071?_skw=Fox+Knives+Baby+Core&hash=item4e6823743f:g:RIMAAeSwvk9qiHvL",
+      "currency": "USD",
+      "timestamp": "2026-12-30T00:39:35.129599+00:00",
+      "total_count": 31
     }
   ],
-  "last_checked": "2026-12-29T14:59:43.498791+00:00",
+  "last_checked": "2026-12-30T00:39:35.129599+00:00",
   "search_id": "fox-baby-core",
   "search_type": "specific",
   "seen_auction_ids": [
