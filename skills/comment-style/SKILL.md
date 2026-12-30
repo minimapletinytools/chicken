@@ -175,6 +175,34 @@ versions of the code that led to this comment.
 Test: would someone who opens this file a year from now, with no access to
 this session, understand the comment?
 
+## Mark who wrote a Markdown file
+
+Start every Markdown documentation file with an HTML comment of six emojis
+that shows how much of the file a human wrote and how much an agent wrote.
+Put the comment on the first line, or directly after the front matter if the
+file has front matter.
+
+| Who wrote the file | First line |
+| --- | --- |
+| An agent wrote all of it | `<!-- 🤖🤖🤖🤖🤖🤖 -->` |
+| A human wrote all of it | `<!-- 🧑🧑🧑🧑🧑🧑 -->` |
+| Both, mostly the human | `<!-- 🧑🧑🧑🧑🤖🤖 -->` |
+| Both, mostly the agent | `<!-- 🧑🤖🤖🤖🤖🤖 -->` |
+
+- **Always write six emojis, 🧑 first and 🤖 after.** The number of each is
+  the rough share of the text that each wrote: three and three means about
+  half each.
+- **A file you create gets six 🤖.**
+- **When you edit a file that already has a mark, move the mark by the share
+  you changed.** A few added sentences in a long human-written file leave the
+  mark alone; rewriting a third of it turns two 🧑 into 🤖. Never add 🧑
+  yourself: only the human claims text as theirs.
+- **Keep a mark the human set.** If the human changed the mark, they have
+  judged the share themselves; don't recompute it.
+- **When a file has no mark and you don't know who wrote it, ask** instead of
+  guessing. Use `git log` on the file first if the history shows the authors.
+- **Code that generates Markdown writes the mark too**, as six 🤖.
+
 ## Other rules
 
 - Use the vocabulary of the code. If the function is `ask(rule, pins)`, write
