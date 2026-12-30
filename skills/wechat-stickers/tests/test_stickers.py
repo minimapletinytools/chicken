@@ -1,14 +1,17 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["cryptography", "pytest"]
+# dependencies = ["cryptography", "pillow", "pytest"]
 # ///
 """Test stickers.py on a made-up WeChat folder. Run: uv run --script tests/test_stickers.py"""
 import hashlib
+import io
+import json
 import sys
 from pathlib import Path
 
 import pytest
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import stickers
@@ -52,7 +55,7 @@ def add(data, folder, name, image):
 
 
 def run(data, out, *extra):
-    return stickers.main([str(out), "--data", str(data), *extra])
+    return stickers.main(["export", str(out), "--data", str(data), *extra])
 
 
 def exported(out):
@@ -99,6 +102,69 @@ def test_reports_missing_key(data, tmp_path, capsys):
     assert "no key found" in capsys.readouterr().err
     assert not out.exists()
     assert run(data, out, "--number", NUMBER) == 0
+
+
+@pytest.fixture
+def album(tmp_path):
+    """An export of six real GIFs. a and b come from the same Photoshop document."""
+    album = tmp_path / "album"
+    folder = album / "wxid/custom"
+    folder.mkdir(parents=True)
+    for name in "cdefab":
+        frames = [Image.new("RGB", (40, 40), "white"), Image.new("RGB", (40, 40), "blue")]
+        frames[0].save(folder / f"{name}.gif", save_all=True, append_images=frames[1:])
+    for name in "ab":
+        with open(folder / f"{name}.gif", "ab") as file:
+            file.write(b'<x xmpMM:OriginalDocumentID="doc1"/>')
+    return album
+
+
+def group(sheets, text, monkeypatch):
+    monkeypatch.setattr(sys, "stdin", io.StringIO(text))
+    return stickers.main(["group", str(sheets)])
+
+
+def names(folder):
+    return sorted(p.name for p in folder.glob("*"))
+
+
+def test_group_moves_stickers_and_next_sheets_show_the_rest(album, tmp_path, capsys, monkeypatch):
+    sheets = tmp_path / "sheets"
+    stickers.main(["sheets", str(album), str(sheets)])
+    assert "same Photoshop document: 1-2" in capsys.readouterr().out
+    order = [Path(p).stem for p in json.loads((sheets / "stickers.json").read_text())]
+    assert order == list("abcdef")
+    group(sheets, "Blue: 1-2 4\n", monkeypatch)
+    assert "without a set: 3 5 6" in capsys.readouterr().out
+    assert names(album / "wxid/sets/Blue") == ["a.gif", "b.gif", "d.gif"]
+    stickers.main(["sheets", str(album), str(sheets)])
+    assert "S1 = Blue" in capsys.readouterr().out
+    assert len(json.loads((sheets / "stickers.json").read_text())) == 3
+    group(sheets, "Blue: 1\nRed: 2 3", monkeypatch)
+    assert len(names(album / "wxid/sets/Blue")) == 4
+
+
+@pytest.mark.parametrize("text", ["A: 1\nB: 1", "A: 7", "A: 0", "A: x", "a/b: 1", ".a: 1", "1 2"])
+def test_group_moves_nothing_when_a_line_is_wrong(album, tmp_path, monkeypatch, text):
+    sheets = tmp_path / "sheets"
+    stickers.main(["sheets", str(album), str(sheets)])
+    with pytest.raises(SystemExit):
+        group(sheets, "Good: 2\n" + text, monkeypatch)
+    assert len(names(album / "wxid/custom")) == 6
+
+
+def test_picture_skips_the_empty_frame(album):
+    assert stickers.picture(album / "wxid/custom/c.gif").getpixel((5, 5)) == (0, 0, 255)
+
+
+def test_export_leaves_moved_stickers_in_their_set(data, tmp_path, capsys):
+    out = tmp_path / "out"
+    run(data, out)
+    account = out / f"{WXID}_1a2b"
+    (account / "sets/Cats").mkdir(parents=True)
+    (account / f"custom/{md5(GIF)}.gif").rename(account / f"sets/Cats/{md5(GIF)}.gif")
+    run(data, out)
+    assert len(exported(out)) == 3 and not names(account / "custom")
 
 
 def test_no_wechat_folder(tmp_path):

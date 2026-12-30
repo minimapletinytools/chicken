@@ -26,6 +26,6 @@ ln -s "$PWD/skills/comment-style" ~/.claude/skills/comment-style
   picks the best of similar shots, names them, and copies them to keep and
   archive folders by category.
 - [wechat-stickers](skills/wechat-stickers/SKILL.md) — exports stickers from the
-  WeChat Mac app as GIF and PNG files.
+  WeChat Mac app as GIF and PNG files, and sorts them into sets.
 
 Skills that only apply to this repo live in `.agents/skills/` instead.
