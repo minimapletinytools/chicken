@@ -3,6 +3,7 @@
 # dependencies = ["numpy", "pillow", "pillow-heif", "pytest"]
 # ///
 """Test the copy step in organize.py. Run: uv run --script tests/test_organize.py"""
+import json
 import sys
 from argparse import Namespace
 from pathlib import Path
@@ -13,12 +14,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import organize
 import photos
 import review
+import videos
 
 
 @pytest.fixture
 def setup(tmp_path):
     db = photos.open_index(tmp_path / "state")
-    db.executescript(review.SCHEMA + organize.SCHEMA)
+    db.executescript(review.SCHEMA + videos.SCHEMA + organize.SCHEMA)
     root = tmp_path / "export"
 
     def add(name, h, decision, category="pets", hidden=0):
@@ -98,6 +100,22 @@ def test_refuses_foreign_files_and_source_folders(setup):
     assert (out / COPIES[2]).read_bytes() == b"mine"
     with pytest.raises(SystemExit):
         run(db, root / "organized")
+
+
+def test_stickers_go_to_their_set_and_leave_keep(setup, tmp_path):
+    db, root, out = setup
+    run(db, out)
+    for part in ("a", "b"):
+        (root / part).mkdir()
+        (root / part / "1.gif").write_bytes(part.encode())
+    still = root / "Part 2/Photos/IMG_1.HEIC"
+    file = tmp_path / "stickers.json"
+    file.write_text(json.dumps({"frog": [str(root / "a/1.gif"), str(root / "b/1.gif"), str(still)]}))
+    organize.load_stickers(db, file)
+    files = run(db, out)
+    assert [f for f in files if f.startswith("stickers")] == [
+        "stickers/frog/1 2.gif", "stickers/frog/1.gif", "stickers/frog/IMG_1.HEIC"]
+    assert COPIES[1] not in files and still.exists()
 
 
 if __name__ == "__main__":

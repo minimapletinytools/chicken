@@ -6,12 +6,15 @@
 """Copy photos to DESTINATION/keep/<category>/ and DESTINATION/archive/<category>/.
 
 Prints a preview unless --apply is given. Never changes the source folders.
+Videos that the user chose to keep go to DESTINATION/videos/<category>/.
+Stickers go to DESTINATION/stickers/<set>/ whatever their verdict.
 Photos with the verdict "delete" are left out and stay in the source folders.
 Run it again after verdicts change: it copies what is missing, and moves or
 removes copies that it made itself.
 """
 import argparse
 import filecmp
+import json
 import os
 import shutil
 from collections import Counter
@@ -20,8 +23,26 @@ from pathlib import Path
 
 import photos
 import review
+import videos
 
-SCHEMA = "CREATE TABLE IF NOT EXISTS copies(source TEXT, destination TEXT PRIMARY KEY);"
+SCHEMA = """
+CREATE TABLE IF NOT EXISTS copies(source TEXT, destination TEXT PRIMARY KEY);
+CREATE TABLE IF NOT EXISTS stickers(source TEXT PRIMARY KEY, name TEXT);
+"""
+
+
+def load_stickers(db, file):
+    """Replace the stored sticker sets with the ones in a JSON file {set: [paths]}."""
+    sets = json.loads(file.read_text())
+    rows = [(path, name) for name, paths in sets.items() for path in paths]
+    for path, name in rows:
+        if not Path(path).is_file():
+            raise SystemExit(f"no such file: {path}")
+        if "/" in name or name.startswith("."):
+            raise SystemExit(f"not usable as a folder name: {name}")
+    db.execute("DELETE FROM stickers")
+    db.executemany("INSERT INTO stickers VALUES(?,?)", rows)
+    db.commit()
 
 
 def wanted(db, destination):
@@ -31,8 +52,11 @@ def wanted(db, destination):
     to each other. Live Photo videos go with their photo.
     """
     found, groups = review.load(db)
+    stickers = db.execute("SELECT source, name FROM stickers ORDER BY source").fetchall()
+    hashes = dict(db.execute("SELECT path, hash FROM files"))
+    moved = {hashes[s] for s, _ in stickers if s in hashes}
     verdicts = {h: v for h, v in review.final(db).items()
-                if h in found and v[2] in ("keep", "archive")}
+                if h in found and h not in moved and v[2] in ("keep", "archive")}
     names = dict(db.execute("SELECT hash, name FROM names"))
     paths, dates = {}, {}
     for path, h, taken, created in db.execute("""
@@ -76,6 +100,21 @@ def wanted(db, destination):
         for file in (source, review.live_video(source)):
             if file:
                 result[folder / (stem + file.suffix)] = file
+    for source, name in stickers:
+        source = Path(source)
+        folder, stem, number = destination / "stickers" / name, source.stem, 2
+        while (folder, (stem + source.suffix).lower()) in used:
+            stem, number = f"{source.stem} {number}", number + 1
+        used.add((folder, (stem + source.suffix).lower()))
+        result[folder / (stem + source.suffix)] = source
+    for h, sources, taken, category, name in db.execute(
+            "SELECT hash, paths, taken, category, name FROM videos WHERE choice = 'keep' ORDER BY paths"):
+        source = Path(json.loads(sources)[0])
+        stem = " ".join(filter(None, (taken, name, source.stem)))
+        target = destination / "videos" / category / (stem + source.suffix)
+        if target in result:
+            target = target.with_name(f"{stem} {h[:6]}{source.suffix}")
+        result[target] = source
     return result
 
 
@@ -151,10 +190,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("destination", type=Path)
     parser.add_argument("--apply", action="store_true", help="copy instead of printing a preview")
+    parser.add_argument("--stickers", type=Path, help="JSON file {set: [paths]} to load first")
     parser.add_argument("--state", type=Path, default=Path.home() / ".photoorganizer")
     args = parser.parse_args()
     db = photos.open_index(args.state)
-    db.executescript(review.SCHEMA + SCHEMA)
+    db.executescript(review.SCHEMA + videos.SCHEMA + SCHEMA)
+    if args.stickers:
+        load_stickers(db, args.stickers)
     organize(db, args)
 
 

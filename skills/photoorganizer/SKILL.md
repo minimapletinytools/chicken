@@ -1,6 +1,6 @@
 ---
 name: photoorganizer
-description: Sort folders of phone photos into categories, pick the best of similar shots, list useless photos, give photos descriptive names, and copy them to keep and archive folders. Use when the user wants to organize, cull, deduplicate or clean up photos in one or more folders. Photos only, not videos.
+description: Sort folders of phone photos into categories, pick the best of similar shots, list useless photos, give photos descriptive names, and copy them to keep and archive folders. Use when the user wants to organize, cull, deduplicate or clean up photos or videos in one or more folders.
 ---
 <!-- 🤖🤖🤖🤖🤖🤖 -->
 
@@ -157,7 +157,43 @@ original name. Similar shots share the date, description and category, so they
 sort together. Live Photo videos go with their photo. Photos with the verdict
 `delete` are not copied. They stay in the source folders, like every original.
 
+Stickers, animated or still, go to `stickers/<set>/` under their original names.
+Write `{set: [paths]}` to `~/.photoorganizer/stickers.json` and pass it once with
+`--stickers`. To find the sets, draw contact sheets of the GIFs and of the small
+images in number order: a set was usually saved in one go. The scan skips GIFs,
+so exclude hidden and deleted ones yourself, with the `Photo Details` CSV files.
+A still sticker leaves `keep` or `archive`.
+
 The script compares every copy with its original. An interrupted run continues
 when started again. After verdicts change, another run copies what is missing and
 removes outdated copies, but only copies that it made and whose original still
 exists.
+
+## Videos
+
+`videos.py` sorts videos into animals, woodworking, accidental and other from six
+frames each. It needs ffmpeg and doesn't listen to the sound.
+
+```
+V="skills/photoorganizer/scripts/videos.py"
+$V scan FOLDERS
+$V sheets         # 8 videos per sheet
+$V tasks
+$V page           # writes ~/.photoorganizer/video-review.html
+$V choices ~/Downloads/video-choices.json
+$V delete         # lists the files, deletes nothing
+```
+
+1. Give Sonnet agents about 19 sheets each. Tell each one to run `$V instructions`
+   and to pipe its verdicts to `$V record ID`.
+2. Look at all accidental and animal videos yourself, and at a sample of the rest.
+3. The user picks for each video: `keep` copies it to `organized_photos/videos/`,
+   `archive` leaves it where it is, and `delete` removes the original file.
+4. Load the choices. Run `organize.py` for the copies: preview first, as above.
+5. Show the user the output of `$V delete`: the files, their number and the size.
+   Say that deletion can't be undone. Only after the user confirms that list, run
+   `$V delete --apply --files NUMBER`.
+
+A suggestion on the page never deletes anything. Only a loaded choice does. The
+script stops if the number differs or a file changed since the scan, and logs each
+file to `~/.photoorganizer/deleted-videos.csv`.
