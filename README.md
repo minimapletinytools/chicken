@@ -25,5 +25,7 @@ ln -s "$PWD/skills/comment-style" ~/.claude/skills/comment-style
 - [photoorganizer](skills/photoorganizer/SKILL.md) — sorts folders of phone photos and videos,
   picks the best of similar shots, names them, and copies them to keep and
   archive folders by category.
+- [wechat-stickers](skills/wechat-stickers/SKILL.md) — exports stickers from the
+  WeChat Mac app as GIF and PNG files.
 
 Skills that only apply to this repo live in `.agents/skills/` instead.
