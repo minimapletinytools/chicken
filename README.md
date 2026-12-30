@@ -22,6 +22,8 @@ ln -s "$PWD/skills/comment-style" ~/.claude/skills/comment-style
 
 - [comment-style](skills/comment-style/SKILL.md) — style rules for code
   comments and documentation.
+- [kakao-stickers](skills/kakao-stickers/SKILL.md) — exports emoticons from the
+  KakaoTalk Mac app as GIF, WebP and PNG files, one folder per pack.
 - [photoorganizer](skills/photoorganizer/SKILL.md) — sorts folders of phone photos and videos,
   picks the best of similar shots, names them, and copies them to keep and
   archive folders by category.
