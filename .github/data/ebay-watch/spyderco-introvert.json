@@ -1,11 +1,11 @@
 {
   "all_time_min_bin_item": {
-    "id": "v1|840042457674|0",
-    "seen_at": "2026-10-21T11:48:10.102959+00:00",
-    "title": "Spyderco C206GP Introvert Knife Integral Index-Finger Hole Black G-10 VG-10 #155",
-    "url": "https://www.ebay.com/itm/840042457674?_skw=Spyderco+Introvert&hash=itemc3966eaa4a:g:Z4EAAeSwn1tq1-Nd"
+    "id": "v1|960370051100|0",
+    "seen_at": "2026-12-31T14:30:25.649851+00:00",
+    "title": "Spyderco C206GP Introvert Knife Integral Index-Finger Hole Black G-10 VG-10 ",
+    "url": "https://www.ebay.com/itm/960370051100?_skw=Spyderco+Introvert&hash=itemdf9a84081c:g:2TsAAeSwEqVrNd4P"
   },
-  "all_time_min_bin_price": 279.95,
+  "all_time_min_bin_price": 279.0,
   "currency": "USD",
   "history": [
     {
@@ -1682,9 +1682,21 @@
       "currency": "USD",
       "timestamp": "2026-12-30T14:17:55.658736+00:00",
       "total_count": 0
+    },
+    {
+      "auction_count": 0,
+      "auction_min": null,
+      "bin_count": 1,
+      "bin_max": 279.0,
+      "bin_median": 279.0,
+      "bin_min": 279.0,
+      "bin_min_url": "https://www.ebay.com/itm/960370051100?_skw=Spyderco+Introvert&hash=itemdf9a84081c:g:2TsAAeSwEqVrNd4P",
+      "currency": "USD",
+      "timestamp": "2026-12-31T14:30:25.649851+00:00",
+      "total_count": 1
     }
   ],
-  "last_checked": "2026-12-30T14:17:55.658736+00:00",
+  "last_checked": "2026-12-31T14:30:25.649851+00:00",
   "search_id": "spyderco-introvert",
   "search_type": "specific",
   "seen_auction_ids": [

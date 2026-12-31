@@ -1625,9 +1625,21 @@
       "currency": "USD",
       "timestamp": "2026-12-30T14:18:14.414160+00:00",
       "total_count": 0
+    },
+    {
+      "auction_count": 0,
+      "auction_min": null,
+      "bin_count": 0,
+      "bin_max": null,
+      "bin_median": null,
+      "bin_min": null,
+      "bin_min_url": null,
+      "currency": "USD",
+      "timestamp": "2026-12-31T14:30:46.766948+00:00",
+      "total_count": 0
     }
   ],
-  "last_checked": "2026-12-30T14:18:14.414160+00:00",
+  "last_checked": "2026-12-31T14:30:46.766948+00:00",
   "search_id": "kizer-micro-sheepdog",
   "search_type": "specific",
   "seen_auction_ids": [],
