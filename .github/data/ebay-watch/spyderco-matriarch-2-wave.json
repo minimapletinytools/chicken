@@ -1706,9 +1706,21 @@
       "currency": "USD",
       "timestamp": "2027-01-01T14:56:35.265708+00:00",
       "total_count": 9
+    },
+    {
+      "auction_count": 0,
+      "auction_min": null,
+      "bin_count": 9,
+      "bin_max": 157.5,
+      "bin_median": 135.0,
+      "bin_min": 95.0,
+      "bin_min_url": "https://www.ebay.com/itm/257875599144?_skw=Spyderco+Matriarch+2+Wave&hash=item3c0a955f28:g:q0UAAeSwiBFrCgl0",
+      "currency": "USD",
+      "timestamp": "2027-01-02T13:42:33.908433+00:00",
+      "total_count": 9
     }
   ],
-  "last_checked": "2027-01-01T14:56:35.265708+00:00",
+  "last_checked": "2027-01-02T13:42:33.908433+00:00",
   "search_id": "spyderco-matriarch-2-wave",
   "search_type": "specific",
   "seen_auction_ids": [
